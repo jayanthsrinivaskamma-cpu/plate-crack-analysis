@@ -29,3 +29,15 @@ Finite-width plate, central hole, one or two through cracks, remote tension.
 ![Crack growth](crack_growth.png)
 
 One 2 mm crack, 100 MPa, placeholder material data.
+
+## Calculation flow
+
+```mermaid
+flowchart TD
+    A[Geometry, load, material] --> B[Geometry factor F]
+    B --> C[Initial K and margin of safety]
+    C --> D{Can the crack keep growing?}
+    D -- Yes --> E[Grow crack, add Paris law cycles]
+    E --> D
+    D -- No --> F[Critical crack, fatigue life, plot]
+```
