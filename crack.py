@@ -100,6 +100,7 @@ def main():
         plt.xlabel("Cycles")
         plt.ylabel("Crack length a (mm)")
         plt.grid(True)
+        plt.title(f"Number of cracks: {x.cracks}")
         plt.savefig("crack_growth.png", dpi=150)
 
 
