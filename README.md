@@ -41,3 +41,7 @@ flowchart TD
     E --> D
     D -- No --> F[Critical crack, fatigue life, plot]
 ```
+
+## Animation
+
+![Crack growth animation](crack_growth.gif)
