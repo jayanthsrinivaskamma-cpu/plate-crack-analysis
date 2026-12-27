@@ -28,7 +28,7 @@ Finite-width plate, central hole, one or two through cracks, remote tension.
 
 ![Crack growth](crack_growth.png)
 
-One 2 mm crack, 100 MPa, placeholder material data.
+Two 2 mm cracks, 100 MPa, placeholder material data.
 
 ## Calculation flow
 
