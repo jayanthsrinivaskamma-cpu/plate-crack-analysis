@@ -23,3 +23,9 @@ Finite-width plate, central hole, one or two through cracks, remote tension.
 - Secant width correction is approximate; check large crack or hole-to-width ratios against FEM or handbook data.
 - After one ligament fails, continued growth is not modelled.
 - Educational use only, not for certification.
+
+## Example result
+
+![Crack growth](crack_growth.png)
+
+One 2 mm crack, 100 MPa, placeholder material data.
